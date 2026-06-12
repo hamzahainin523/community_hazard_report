@@ -1,0 +1,22 @@
+# ===== Sensitive Config (contains passwords & API keys) =====
+config/db.php
+config/gemini.php
+
+# ===== User Uploads (not part of source code) =====
+uploads/alerts/
+uploads/avatars/
+uploads/evidence/
+uploads/profiles/
+uploads/reports/
+
+# ===== OS & Editor Files =====
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ===== Test files =====
+test_*.php
